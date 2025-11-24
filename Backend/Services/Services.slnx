@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="APIGateway/APIGateway.csproj" Id="a4b6d78e-4eb1-46b9-ad49-b0b6eafba672" />
+  <Project Path="OrderService/OrderService.csproj" />
+  <Project Path="PaymentService/PaymentService.csproj" Id="35dd38f6-8547-42af-9fdf-938a45065ed5" />
+  <Project Path="ReportService/ReportService.csproj" Id="b043af3f-12fd-409b-884c-06f59f2e90d9" />
+</Solution>
